@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="赖楚君的像素房间作品集：绘画册、文件夹、学生卡、信箱，墙上还挂着生活里拍下的相片。">
+<title>像素房间 · 赖楚君作品集</title>
+<link rel="preconnect" href="https://miaoda.feishu.cn" crossorigin>
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Silkscreen:wght@400;700&family=ZCOOL+QingKe+HuangYou&family=Noto+Sans+SC:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app" id="app">
+
+  <div class="stage-vp" id="stageVp">
+    <div class="stage" id="stage">
+      <canvas id="scene" class="scene" width="480" height="300" aria-hidden="true"></canvas>
+      <canvas id="sceneFx" class="scene" width="480" height="300" aria-hidden="true"></canvas>
+      <div class="stage-shade" aria-hidden="true"></div>
+      <div class="scene-sparkles" id="sceneSparkles" aria-hidden="true"></div>
+      <div class="hotspots" id="hotspots"></div>
+
+      <div class="tag tag-hint" aria-hidden="true">
+        <span class="blink">✦</span> 点击桌上的物件，窗口会从物件里长出来 <span class="blink">✦</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="dock-wrap">
+    <div class="dock" id="dock" role="list" aria-label="桌上的四个物件"></div>
+    <div class="nameplate">
+      <div class="np-clock">
+        <span class="np-clock-icon" aria-hidden="true">✦</span>
+        <span id="clock">02:17</span>
+        <span class="np-dim">HKT</span>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div class="win-layer" id="winLayer"></div>
+<div class="confirm-layer" id="confirmLayer"></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/pixel.js"></script>
+<script src="js/sprites.js"></script>
+<script src="js/scene.js"></script>
+<script src="js/works.js"></script>
+<script src="js/data.js"></script>
+<script src="js/share.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/editor.js"></script>
+<script src="js/windows.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
